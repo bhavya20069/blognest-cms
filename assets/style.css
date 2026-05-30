@@ -1,0 +1,36 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background:#f5f7fa;
+}
+
+/* Navbar */
+.custom-navbar{
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+/* Hero */
+.hero-section{
+    height:90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+}
+
+/* Feature Cards */
+.feature-card{
+    border:none;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+}
+
+/* Footer */
+.footer{
+    background:#111827;
+}
